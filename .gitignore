@@ -1,0 +1,5 @@
+build/
+.idea/
+mydb/
+products.csv
+.DS_Store

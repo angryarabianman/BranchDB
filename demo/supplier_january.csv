@@ -1,0 +1,10 @@
+sku,name,price,in_stock
+1001,Bolt M6x20,30,true
+1002,Nut M6 (DIN 934),8,true
+1004,Bolt M8x30,44,true
+1005,Nut M8,14,true
+1006,Anchor 10mm,95,false
+1008,"Screw 4x40, zinc",16,true
+1009,Washer 8mm,4,true
+1010,Bolt M10x40,70,true
+1011,Hook 5 mm,22,true
